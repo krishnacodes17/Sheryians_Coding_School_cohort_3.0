@@ -1,0 +1,25 @@
+{
+  "name": "day-115_implement_rag",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.133",
+    "@ai-sdk/groq": "^4.0.91",
+    "@ai-sdk/xai": "^5.0.57",
+    "@langchain/core": "^1.5.2",
+    "@langchain/textsplitters": "^1.0.2",
+    "@pinecone-database/pinecone": "^10.1.0",
+    "ai": "^7.1.1",
+    "dotenv": "^18.0.10",
+    "mongodb": "^7.10.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "type": "module"
+}
